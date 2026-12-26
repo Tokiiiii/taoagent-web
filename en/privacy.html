@@ -20,7 +20,7 @@
 
 <main>
 <h1>Privacy Policy</h1>
-<p class="dates">Established: December 20, 2026</p>
+<p class="dates">Established: December 20, 2026 / Revised: December 27, 2026</p>
 <p class="note">This is an English translation for reference. If it differs from the <a href="../privacy.html">Japanese version</a>, the Japanese version prevails.</p>
 
 <p>T0k1 (the "Operator") sets out this Privacy Policy (this "Policy") for the information handled by the Discord bot "TAO Agent" (the "Service").</p>
@@ -36,7 +36,13 @@
 
 <section id="article-2">
 <h2>Article 2 (Scope)</h2>
-<p>This Policy applies to the information of people who use the Service in a Discord server where the Service is installed (a "Server"), and of the administrators of that Server (together, "Users").</p>
+<p>This Policy applies to the information of the following people (together, "Users").</p>
+<ul>
+  <li>People who play TAO or use the Service in a Discord server where the Service is installed (a "Server")</li>
+  <li>People who send messages in the channels of a Server that the Service can see</li>
+  <li>The administrators of a Server</li>
+  <li>People who add the Service to their own Discord account and use it</li>
+</ul>
 </section>
 
 <section id="article-3">
@@ -66,7 +72,7 @@
   </li>
   <li>
     <p><strong>Information received through requests and bug reports (<code>/feedback</code>)</strong></p>
-    <p>The text and images sent, and the user ID and name of the sender.</p>
+    <p>The type, text and images of what is sent, the user ID and name of the sender, and the ID and name of the Server it is sent from. To stop unwanted submissions, the Service may record the user ID of a person whose submissions are no longer accepted, and the date and time.</p>
   </li>
   <li>
     <p><strong>Operation logs</strong></p>
@@ -77,8 +83,8 @@
     </ul>
   </li>
   <li>
-    <p><strong>Information used for display</strong></p>
-    <p>When showing rankings and similar views, the Service gets usernames, display names, avatars and Server names from Discord. These are used only temporarily for display and, except for the logs in the previous item, are not stored.</p>
+    <p><strong>Information used for display and checks</strong></p>
+    <p>To show rankings, give roles, sort people into hunting contest teams, guide new players and so on, the Service gets usernames, display names, avatars, Server names, members' roles and the date and time they joined the Server from Discord. These are used only temporarily and, except for the logs in the previous item, are not stored. The teams people are sorted into are stored as part of the hunting contest records in item 2.</p>
   </li>
 </ol>
 </section>
@@ -86,7 +92,7 @@
 <section id="article-4">
 <h2>Article 4 (Information We Do Not Collect)</h2>
 <ol>
-  <li>Because of how Discord works, the Service receives the messages in the channels it can see. The Service reads only the messages sent by TAO. It does not read or store the content of any other message. For members' messages, it only checks whether they mention the role used for free-channel notifications.</li>
+  <li>Because of how Discord works, the Service receives the messages in the channels it can see. The Service reads only the messages sent by TAO. It does not read the content of any other message, and does not store it in the database or logs. However, the messages it receives remain temporarily in memory as described in Article 8. For members' messages, it only checks whether they mention the role used for free-channel notifications.</li>
   <li>The Operator does not collect email addresses, passwords, IP addresses or payment information.</li>
   <li>The Operator does not use the information it collects to train machine learning or AI models.</li>
 </ol>
@@ -108,22 +114,24 @@
 <p>Due to the nature of its features, the Service shows the following information to other Users.</p>
 <ol>
   <li>Rankings of defeated enemies, points, login days and others (usernames are shown). There are rankings for each Server and rankings across all Servers where the Service is installed.</li>
-  <li>The names and ranks of Servers that take part in the server ranking</li>
+  <li>For each Server that takes part in the server ranking: its name, icon and rank, the number of enemies defeated, and the number of people who defeated them</li>
   <li>The records shown by <code>/info user</code> and by the "TAOの記録" (TAO records) menu that appears when you right-click a user (other people's records can also be viewed)</li>
-  <li>Messages the Service sends to channels, such as rare enemy notifications, free-channel notifications, hunting contest boards and results, scheduled ranking posts and celebration replies</li>
-  <li>Records of point shop exchanges (shown to the administrators of that Server)</li>
+  <li>Messages the Service sends to channels, such as rare enemy notifications, free-channel notifications, waiting list notifications, hunting contest boards and results, scheduled ranking posts and celebration replies</li>
+  <li>Records of point shop exchanges (shown to the administrators of that Server and to people who can see the channel the administrators chose for notifications)</li>
+  <li>The person using a channel and the time it was last used, shown on the free-channel board and by <code>/aki</code></li>
 </ol>
 </section>
 
 <section id="article-7">
 <h2>Article 7 (Where Information Is Stored and Outside Services)</h2>
 <ol>
-  <li>The information in Article 3 (except items 4 and 5) is stored in a database on a server managed by the Operator.</li>
+  <li>The information in Article 3, items 1 and 2, and the records in item 3 of people whose submissions are no longer accepted, are stored in a database on a server managed by the Operator. Operation logs such as errors also remain on a server managed by the Operator.</li>
   <li>To run the Service, the Operator uses the following services. These companies are located outside Japan.
     <ul>
-      <li>Discord (Discord Inc., United States): The Service runs on Discord. Logs of commands and of joining and leaving Servers are sent to a Discord channel managed by the Operator, and what is sent with <code>/feedback</code> is sent to a private channel in the Service's support server.</li>
+      <li>Discord (Discord Inc., United States): The Service runs on Discord. Operation logs, such as commands, joining and leaving Servers, and errors, are sent to a Discord channel managed by the Operator, and what is sent with <code>/feedback</code> is sent to a private channel in the Service's support server.</li>
       <li>Cloudflare R2 (Cloudflare, Inc., United States): Stores database backups. Backups are encrypted before they are sent, so Cloudflare cannot read their contents.</li>
-      <li>GitHub (GitHub, Inc., United States): Error details are recorded in a GitHub repository that only the Operator can see.</li>
+      <li>GitHub (GitHub, Inc., United States): Error details are recorded in a private GitHub repository managed by the Operator.</li>
+      <li>Claude (Anthropic PBC, United States): Used to develop the Service and investigate bugs. Claude may be given error details (which may include Server, channel and user IDs) and similar information to read, to the extent needed for the investigation.</li>
     </ul>
   </li>
   <li>The Operator does not give the information it collects to third parties, except in the following cases.
@@ -147,7 +155,14 @@
   </li>
   <li>Removing the Service from a Server does not immediately delete that Server's information. To have it deleted, make a request as described in Article 11.</li>
   <li>Logs and error records are kept without a set retention period. When their deletion is requested, they are deleted as described in Article 11.</li>
-  <li>Database backups are kept for 7 days on a server managed by the Operator and for up to 2 years in Cloudflare R2 (30 daily, 12 weekly and 24 monthly backups). Information deleted from the database remains in the backups until their retention period ends.</li>
+  <li>Database backups are kept for 7 days on a server managed by the Operator and for up to 2 years in Cloudflare R2 (30 daily, 12 weekly and 24 monthly backups). Backups taken before the Service is updated are kept for 30 days on a server managed by the Operator. Information deleted from the database remains in the backups until their retention period ends.</li>
+  <li>The following information remains temporarily in the memory of the Service. It is not stored in the database, and it is erased when the Service restarts.
+    <ul>
+      <li>Messages received from Discord (up to a set number of the newest messages for each channel) and the information in Article 3, item 5</li>
+      <li>What was entered in an input form (modal) when sending it failed (so that it can be shown when the form is opened again; it is erased when the form is sent successfully, and may also be erased when the form is opened again after someone else has changed the setting; attached images are not kept)</li>
+      <li>Information the Service uses to operate without storing it in the database, such as when a person last sent <code>/feedback</code></li>
+    </ul>
+  </li>
   <li>If the Service is shut down, the information in the database and the backups will be deleted.</li>
 </ol>
 </section>
@@ -158,7 +173,7 @@
   <li>To prevent leaks, loss and damage of the information it collects, the Operator takes the following measures.
     <ul>
       <li>Only the Operator handles the database and the credentials for the bot, GitHub and Cloudflare.</li>
-      <li>Database backups are encrypted.</li>
+      <li>Backups sent to Cloudflare R2 are encrypted. Backups on a server managed by the Operator can be read only by the Operator.</li>
       <li>Secret values such as passwords and keys are removed from error records.</li>
     </ul>
   </li>
@@ -174,7 +189,7 @@
 <section id="article-11">
 <h2>Article 11 (Requests for Deletion and Disclosure)</h2>
 <ol>
-  <li>You can delete your own records of enemy ranks, pets, materials, damage, pierce counts of the skill 原点回帰 and Luna at any time with <code>/info reset</code>. This command does not delete the defeat counts and points used for rankings.</li>
+  <li>You can delete your own records of enemy ranks, pets, materials, damage, pierce counts of the skill 原点回帰 and Luna at any time with <code>/info reset</code>. This command does not delete the defeat counts and points used for rankings, login days, point shop and hunting contest records, or settings.</li>
   <li>To request deletion, correction, disclosure or suspension of use of your other information, contact the Operator through the contacts in Article 12. Deletion of a Server's information can be requested by that Server's administrators.</li>
   <li>The Operator will confirm that the request comes from the person concerned, for example by the Discord account used to make it, and will respond without delay. There is no charge.</li>
   <li>Deleted information cannot be restored.</li>
@@ -202,6 +217,18 @@
 <h2>Revision History</h2>
 <ul>
   <li>December 20, 2026: Established</li>
+  <li>December 27, 2026: Revised the following to match how the Service actually works
+    <ul>
+      <li>Article 2: Added people who play TAO, people who send messages in the channels the Service can see, and people who add the Service to their own Discord account</li>
+      <li>Article 3: Added information received through <code>/feedback</code> and information used for display and checks</li>
+      <li>Articles 4 and 8: Added information that remains temporarily in memory</li>
+      <li>Article 6: Added information shown to other Users, such as the free-channel board</li>
+      <li>Article 7: Corrected the description of the information stored in the database and of the GitHub repository where errors are recorded, and added where logs are sent and stored and Claude as a service used</li>
+      <li>Article 8: Added how long backups taken before an update are kept</li>
+      <li>Article 9: Corrected a sentence that read as if all backups were encrypted, to match how they are actually kept</li>
+      <li>Article 11: Added information that <code>/info reset</code> does not delete</li>
+    </ul>
+  </li>
 </ul>
 </section>
 </main>
