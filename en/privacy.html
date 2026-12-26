@@ -160,7 +160,7 @@
     <ul>
       <li>Messages received from Discord (up to a set number of the newest messages for each channel) and the information in Article 3, item 5</li>
       <li>What was entered in an input form (modal) when sending it failed (so that it can be shown when the form is opened again; it is erased when the form is sent successfully, and may also be erased when the form is opened again after someone else has changed the setting; attached images are not kept)</li>
-      <li>Temporary records used for its operation, such as when a person last sent <code>/feedback</code>, and who last used a channel and when</li>
+      <li>Information the Service uses to operate without storing it in the database, such as when a person last sent <code>/feedback</code></li>
     </ul>
   </li>
   <li>If the Service is shut down, the information in the database and the backups will be deleted.</li>
@@ -224,7 +224,8 @@
       <li>Articles 4 and 8: Added information that remains temporarily in memory</li>
       <li>Article 6: Added information shown to other Users, such as the free-channel board</li>
       <li>Article 7: Corrected the description of the information stored in the database and of the GitHub repository where errors are recorded, and added where logs are sent and stored and Claude as a service used</li>
-      <li>Articles 8 and 9: Added how long backups taken before an update are kept, and made clear that only the backups sent to Cloudflare R2 are encrypted</li>
+      <li>Article 8: Added how long backups taken before an update are kept</li>
+      <li>Article 9: Corrected a sentence that read as if all backups were encrypted, to match how they are actually kept</li>
       <li>Article 11: Added information that <code>/info reset</code> does not delete</li>
     </ul>
   </li>
