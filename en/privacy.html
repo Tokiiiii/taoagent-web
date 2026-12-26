@@ -39,6 +39,7 @@
 <p>This Policy applies to the information of the following people (together, "Users").</p>
 <ul>
   <li>People who play TAO or use the Service in a Discord server where the Service is installed (a "Server")</li>
+  <li>People who send messages in the channels of a Server that the Service can see</li>
   <li>The administrators of a Server</li>
   <li>People who add the Service to their own Discord account and use it</li>
 </ul>
@@ -83,7 +84,7 @@
   </li>
   <li>
     <p><strong>Information used for display and checks</strong></p>
-    <p>To show rankings, give roles, sort people into hunting contest teams, guide new players and so on, the Service gets usernames, display names, avatars, Server names, members' roles and the date and time they joined the Server from Discord. These are used only temporarily and, except for the logs in the previous item and hunting contest teams, are not stored.</p>
+    <p>To show rankings, give roles, sort people into hunting contest teams, guide new players and so on, the Service gets usernames, display names, avatars, Server names, members' roles and the date and time they joined the Server from Discord. These are used only temporarily and, except for the logs in the previous item, are not stored. The teams people are sorted into are stored as part of the hunting contest records in item 2.</p>
   </li>
 </ol>
 </section>
@@ -124,7 +125,7 @@
 <section id="article-7">
 <h2>Article 7 (Where Information Is Stored and Outside Services)</h2>
 <ol>
-  <li>The information in Article 3 (except what is sent under item 3, and items 4 and 5) is stored in a database on a server managed by the Operator. Operation logs such as errors also remain on a server managed by the Operator.</li>
+  <li>The information in Article 3, items 1 and 2, and the records in item 3 of people whose submissions are no longer accepted, are stored in a database on a server managed by the Operator. Operation logs such as errors also remain on a server managed by the Operator.</li>
   <li>To run the Service, the Operator uses the following services. These companies are located outside Japan.
     <ul>
       <li>Discord (Discord Inc., United States): The Service runs on Discord. Operation logs, such as commands, joining and leaving Servers, and errors, are sent to a Discord channel managed by the Operator, and what is sent with <code>/feedback</code> is sent to a private channel in the Service's support server.</li>
@@ -158,7 +159,8 @@
   <li>The following information remains temporarily in the memory of the Service. It is not stored in the database, and it is erased when the Service restarts.
     <ul>
       <li>Messages received from Discord (up to a set number of the newest messages for each channel) and the information in Article 3, item 5</li>
-      <li>What was entered in an input form (modal) when sending it failed (so that it can be shown when the form is opened again; it is also erased when the form is sent successfully or when someone else changes the setting; attached images are not kept)</li>
+      <li>What was entered in an input form (modal) when sending it failed (so that it can be shown when the form is opened again; it is erased when the form is sent successfully, and may also be erased when the form is opened again after someone else has changed the setting; attached images are not kept)</li>
+      <li>Temporary records used for its operation, such as when a person last sent <code>/feedback</code>, and who last used a channel and when</li>
     </ul>
   </li>
   <li>If the Service is shut down, the information in the database and the backups will be deleted.</li>
@@ -217,12 +219,12 @@
   <li>December 20, 2026: Established</li>
   <li>December 27, 2026: Revised the following to match how the Service actually works
     <ul>
-      <li>Article 2: Added people who play TAO and people who add the Service to their own Discord account</li>
+      <li>Article 2: Added people who play TAO, people who send messages in the channels the Service can see, and people who add the Service to their own Discord account</li>
       <li>Article 3: Added information received through <code>/feedback</code> and information used for display and checks</li>
       <li>Articles 4 and 8: Added information that remains temporarily in memory</li>
       <li>Article 6: Added information shown to other Users, such as the free-channel board</li>
-      <li>Article 7: Added where logs are sent and stored, and added Claude to the services used</li>
-      <li>Articles 8 and 9: Added how long backups taken before an update are kept, and clarified which backups are encrypted</li>
+      <li>Article 7: Corrected the description of the information stored in the database and of the GitHub repository where errors are recorded, and added where logs are sent and stored and Claude as a service used</li>
+      <li>Articles 8 and 9: Added how long backups taken before an update are kept, and made clear that only the backups sent to Cloudflare R2 are encrypted</li>
       <li>Article 11: Added information that <code>/info reset</code> does not delete</li>
     </ul>
   </li>
