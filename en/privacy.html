@@ -87,8 +87,8 @@
     <p>To show rankings, give roles, sort people into hunting contest teams, guide new players and so on, the Service gets usernames, display names, avatars, Server names, members' roles and the date and time they joined the Server from Discord. These are used only temporarily and, except for the logs in the previous item, are not stored. The teams people are sorted into are stored as part of the hunting contest records in item 2.</p>
   </li>
   <li>
-    <p><strong>Posts in the support server's forum</strong></p>
-    <p>For each post that the Operator decides to act on in the support server's forum (for requests, bugs and questions), the Service receives its title, its text, its images (those the Operator selects) and a link to the post. This information does not include the name or user ID of the person who posted it, except where they appear in the title, text or images.</p>
+    <p><strong>Posts and replies in the support server's forum</strong></p>
+    <p>For each post that the Operator decides to act on in the support server's forum (for requests, bugs and questions), the Service receives its title, its text, its images (those the Operator selects) and a link to the post. When the Operator answers a reply to a post, the Service also receives the text of that reply, its images (those the Operator selects), a link to it, and the text of the earlier replies to the same post (including those written by other people). This information does not include the names or user IDs of the people who posted or replied, except where they appear in the title, text or images.</p>
   </li>
 </ol>
 </section>
@@ -96,7 +96,7 @@
 <section id="article-4">
 <h2>Article 4 (Information We Do Not Collect)</h2>
 <ol>
-  <li>Because of how Discord works, the Service receives the messages in the channels it can see. The Service reads only the messages sent by TAO and the posts in Article 3, item 6. It does not read the content of any other message, and does not store it in the database or logs. However, the messages it receives remain temporarily in memory as described in Article 8. For members' messages, except for the posts in Article 3, item 6, it only checks whether they mention the role used for free-channel notifications.</li>
+  <li>Because of how Discord works, the Service receives the messages in the channels it can see. The Service reads only the messages sent by TAO and the posts and replies in Article 3, item 6. It does not read the content of any other message, and does not store it in the database or logs. However, the messages it receives remain temporarily in memory as described in Article 8. For members' messages, except for the posts and replies in Article 3, item 6, it only checks whether they mention the role used for free-channel notifications.</li>
   <li>The Operator does not collect email addresses, passwords, IP addresses or payment information.</li>
   <li>The Operator does not use the information it collects to train machine learning or AI models.</li>
 </ol>
@@ -169,7 +169,7 @@
       <li>Information the Service uses to operate without storing it in the database, such as when a person last sent <code>/feedback</code></li>
     </ul>
   </li>
-  <li>If the Service is shut down, the database, the backups, the logs, the error records and the information in Article 3, items 3 and 6 (except for the original posts in the forum) will be deleted.</li>
+  <li>If the Service is shut down, the database, the backups, the logs, the error records and the information in Article 3, items 3 and 6 (except for the original posts and replies in the forum) will be deleted.</li>
 </ol>
 </section>
 
@@ -238,6 +238,7 @@
   <li>December 28, 2026: Revised the following
     <ul>
       <li>Articles 3 and 4: Added information received from posts in the support server's forum</li>
+      <li>Articles 3, 4 and 8: Added information received from replies in the support server's forum</li>
       <li>Article 3: Added what is recorded when a right-click menu is used</li>
       <li>Article 6: Added the menu that appears when you right-click a message</li>
       <li>Article 7: Added the information from forum posts to what is recorded in GitHub and given to Claude to read</li>
