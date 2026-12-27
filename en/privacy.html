@@ -160,7 +160,7 @@
     </ul>
   </li>
   <li>Removing the Service from a Server does not immediately delete that Server's information. To have it deleted, make a request as described in Article 11.</li>
-  <li>Logs, error records and the information in Article 3, item 6 are kept without a set retention period. When their deletion is requested, they are deleted as described in Article 11.</li>
+  <li>Logs, error records and the information in Article 3, items 3 and 6 are kept without a set retention period. When their deletion is requested, they are deleted as described in Article 11.</li>
   <li>Database backups are kept for 7 days on a server managed by the Operator and for up to 2 years in Cloudflare R2 (30 daily, 12 weekly and 24 monthly backups). Backups taken before the Service is updated are kept for 30 days on a server managed by the Operator. Information deleted from the database remains in the backups until their retention period ends.</li>
   <li>The following information remains temporarily in the memory of the Service. It is not stored in the database, and it is erased when the Service restarts.
     <ul>
@@ -169,7 +169,7 @@
       <li>Information the Service uses to operate without storing it in the database, such as when a person last sent <code>/feedback</code></li>
     </ul>
   </li>
-  <li>If the Service is shut down, the database, the backups, the logs, the error records and the information in Article 3, items 3 and 6 will be deleted.</li>
+  <li>If the Service is shut down, the database, the backups, the logs, the error records and the information in Article 3, items 3 and 6 (except for the original posts in the forum) will be deleted.</li>
 </ol>
 </section>
 
@@ -242,7 +242,7 @@
       <li>Article 6: Added the menu that appears when you right-click a message</li>
       <li>Article 7: Added the information from forum posts to what is recorded in GitHub and given to Claude to read</li>
       <li>Article 7: Added the use of the services in paragraph 2 and the display described in Article 6 to the description of when information is given to third parties</li>
-      <li>Article 8: Added how long the information from forum posts is kept, and added to the information deleted if the Service is shut down</li>
+      <li>Article 8: Added how long the information from forum posts and <code>/feedback</code> is kept, and added to the information deleted if the Service is shut down</li>
     </ul>
   </li>
 </ul>
