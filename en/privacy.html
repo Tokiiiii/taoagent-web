@@ -77,7 +77,7 @@
   <li>
     <p><strong>Operation logs</strong></p>
     <ul>
-      <li>When a command is used: the command name and the text entered, the user ID, username, display name and avatar of the person who used it, the Server ID, name and icon, the channel ID and name, and the date and time</li>
+      <li>When a command is used: the command name and the text entered (for right-click menus, the user ID of the person it was used on), the user ID, username, display name and avatar of the person who used it, the Server ID, name and icon, the channel ID and name, and the date and time</li>
       <li>When the Service joins or leaves a Server: the Server ID, name, icon and member count, and the user ID and display name of the Server owner</li>
       <li>When an error occurs: details of the error (which may include Server, channel and user IDs)</li>
     </ul>
@@ -88,7 +88,7 @@
   </li>
   <li>
     <p><strong>Posts in the support server's forum</strong></p>
-    <p>For the posts in the support server's forum for requests, bugs and questions that the Operator decides to act on, the Service receives the title, the text, the number of images and a link to the post. This information does not include the name or user ID of the person who posted it.</p>
+    <p>When the Operator decides to act on a post in the support server's forum for requests, bugs and questions, the Service receives its title, text and images and a link to the post. This information does not include the name or user ID of the person who posted it, except where they appear in the title, text or images.</p>
   </li>
 </ol>
 </section>
@@ -96,7 +96,7 @@
 <section id="article-4">
 <h2>Article 4 (Information We Do Not Collect)</h2>
 <ol>
-  <li>Because of how Discord works, the Service receives the messages in the channels it can see. The Service reads only the messages sent by TAO and the posts in Article 3, item 6. It does not read the content of any other message, and does not store it in the database or logs. However, the messages it receives remain temporarily in memory as described in Article 8. For members' messages, it only checks whether they mention the role used for free-channel notifications.</li>
+  <li>Because of how Discord works, the Service receives the messages in the channels it can see. The Service reads only the messages sent by TAO and the posts in Article 3, item 6. It does not read the content of any other message, and does not store it in the database or logs. However, the messages it receives remain temporarily in memory as described in Article 8. For members' messages, except for the posts in Article 3, item 6, it only checks whether they mention the role used for free-channel notifications.</li>
   <li>The Operator does not collect email addresses, passwords, IP addresses or payment information.</li>
   <li>The Operator does not use the information it collects to train machine learning or AI models.</li>
 </ol>
@@ -134,8 +134,8 @@
     <ul>
       <li>Discord (Discord Inc., United States): The Service runs on Discord. Operation logs, such as commands, joining and leaving Servers, and errors, are sent to a Discord channel managed by the Operator, and what is sent with <code>/feedback</code> is sent to a private channel in the Service's support server.</li>
       <li>Cloudflare R2 (Cloudflare, Inc., United States): Stores database backups. Backups are encrypted before they are sent, so Cloudflare cannot read their contents.</li>
-      <li>GitHub (GitHub, Inc., United States): Error details and the information in Article 3, item 6 are recorded in a private GitHub repository managed by the Operator.</li>
-      <li>Claude (Anthropic PBC, United States): Used to develop the Service and investigate bugs. Claude may be given error details (which may include Server, channel and user IDs) and similar information to read, to the extent needed for the investigation. To respond to requests and bug reports, Claude is also given the information in Article 3, item 6 to read.</li>
+      <li>GitHub (GitHub, Inc., United States): Error details and the information in Article 3, item 6 (for images, only links to them) are recorded in a private GitHub repository managed by the Operator.</li>
+      <li>Claude (Anthropic PBC, United States): Used to develop the Service and investigate bugs. Claude may be given error details (which may include Server, channel and user IDs) and similar information to read, to the extent needed for the investigation. To respond to requests, bug reports and questions, Claude is also given the information in Article 3, item 6 to read.</li>
     </ul>
   </li>
   <li>The Operator does not give the information it collects to third parties, except in the following cases.
@@ -236,6 +236,7 @@
   <li>December 28, 2026: Revised the following
     <ul>
       <li>Articles 3 and 4: Added information received from posts in the support server's forum</li>
+      <li>Article 3: Added what is recorded when a right-click menu is used</li>
       <li>Article 6: Added the menu that appears when you right-click a message</li>
       <li>Article 7: Added the information from forum posts to what is recorded in GitHub and given to Claude to read</li>
       <li>Article 8: Added how long the information from forum posts is kept</li>
